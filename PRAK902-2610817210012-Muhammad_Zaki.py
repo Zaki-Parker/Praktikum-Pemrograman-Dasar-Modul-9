@@ -1,0 +1,8 @@
+nilaiMurid = list(map(int, input().split()))
+nilaiMurid.sort()
+nilaiTotal = sum(nilaiMurid)
+rataRata = nilaiTotal / len(nilaiMurid)
+print("Nilai Urut:", nilaiMurid)
+print("Tertinggi: ", nilaiMurid[-1])
+print("Terendah: ", nilaiMurid[0])
+print(f"Rata-rata: {rataRata:.2f}")
